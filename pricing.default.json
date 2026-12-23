@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "currency": "USD",
+  "source": "https://console.sakana.ai/pricing (captured 2026-12-23)",
+  "note": "Default prices for reference. Override with --pricing, SAKANA_USAGE_PRICING, or ~/.config/sakana-usage/pricing.json.",
+  "models": [
+    {
+      "id": "fugu-max-v1.0",
+      "aliases": ["fugu-max"],
+      "effective_from": "2026-09-11T00:00:00Z",
+      "tiers": [
+        {
+          "input_per_mtok": 2.0,
+          "cached_input_per_mtok": 0.25,
+          "output_per_mtok": 6.0
+        }
+      ]
+    },
+    {
+      "id": "fugu-max-v2.0",
+      "aliases": ["fugu-max"],
+      "effective_from": "2026-12-15T00:00:00Z",
+      "tiers": [
+        {
+          "input_per_mtok": 1.0,
+          "cached_input_per_mtok": 0.10,
+          "output_per_mtok": 4.5
+        }
+      ]
+    },
+    {
+      "id": "fugu-ultra-v2.0",
+      "aliases": ["fugu-ultra", "fugu-ultra-v1.1", "fugu-ultra-v1.0", "fugu-ultra-20260615"],
+      "effective_from": "2026-06-21T00:00:00Z",
+      "tiers": [
+        {
+          "max_input_tokens": 272000,
+          "input_per_mtok": 5.0,
+          "cached_input_per_mtok": 0.50,
+          "output_per_mtok": 30.0
+        },
+        {
+          "input_per_mtok": 10.0,
+          "cached_input_per_mtok": 1.0,
+          "output_per_mtok": 45.0
+        }
+      ]
+    },
+    {
+      "id": "sakana-namazu-v1.0",
+      "aliases": ["sakana-namazu"],
+      "effective_from": "2026-01-01T00:00:00Z",
+      "tiers": [
+        {
+          "input_per_mtok": 1.90,
+          "cached_input_per_mtok": 0.30,
+          "output_per_mtok": 6.0
+        }
+      ]
+    },
+    {
+      "id": "fugu",
+      "effective_from": "2027-01-05T01:00:00Z",
+      "tiers": [
+        {
+          "max_input_tokens": 272000,
+          "input_per_mtok": 5.0,
+          "cached_input_per_mtok": 0.25,
+          "output_per_mtok": 25.0
+        },
+        {
+          "input_per_mtok": 7.0,
+          "cached_input_per_mtok": 0.35,
+          "output_per_mtok": 35.0
+        }
+      ]
+    }
+  ]
+}
